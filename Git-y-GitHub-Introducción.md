@@ -20,7 +20,7 @@ Acciones --> podemos utilizar una cantidad de comandos interesantes;
 
 - importante siempre hacer pull antes que push y antes que hacer pull hagamos commit sobre nuestros archivos para que no se vean afectados por la nueva información entrante, trackear nuestra información por medio de commits nos ahorrara muchos inconvenientes.
 	
-- hacer merge selectivo[git checkout <source_branch> <paht_archivos_que_quiero_pasar>]: debo estar parado sobre la rama a la que quiero enviar los archivos, muy útil en el caso 	de que en una rama en la que yo este atacando un problema por ejemplo se generen varias soluciones, pero yo solo quiero enviar una solución a Development, la que según mi criterio mejor lo soluciona, en este caso no quiero hacer un merge total enviando 	todos mis archivos, sino que solo estoy interesado en enviar esa solución en particular.
+- hacer pasar archivos selectivamente[git checkout <source_branch> <paht_archivos_que_quiero_pasar>]: debo estar parado sobre la rama a la que quiero enviar los archivos, muy útil en el caso 	de que en una rama en la que yo este atacando un problema por ejemplo se generen varias soluciones, pero yo solo quiero enviar una solución a Development, la que según mi criterio mejor lo soluciona, en este caso no quiero hacer un merge total enviando 	todos mis archivos, sino que solo estoy interesado en enviar esa solución en particular.
 	
 - traerme un commit de otra rama[git cherry-pick <hash_commit>]: como habíamos hablado 	anteriormente Git gira entorno a los commit y yo puedo traerme un commit de otra branch a mi HEADER en mi rama actual, en este caso tengo que estar en la rama donde quiero traer el commit y ejecutar el comando
 
